@@ -8,9 +8,15 @@ public class PlayerMovement : MonoBehaviour
     public float jumpForce = 10f;
 
     public Rigidbody2D rb;
+    public Animator anim;
 
     private bool isGrounded;
 
+    private void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        anim = GetComponent<Animator>();
+    }
     void Update()
     {
         Movement();
@@ -23,13 +29,32 @@ public class PlayerMovement : MonoBehaviour
 
         if (Keyboard.current.aKey.isPressed)
         {
+            if (Keyboard.current.leftShiftKey.isPressed)
+                moveSpeed = 20f;
+            else
+            {
+                moveSpeed = 10f;
+            }
             speedX = -moveSpeed;
+            transform.localScale = new Vector3(-1, 1, 1);
+            anim.SetBool("running", true);
         }
         else if (Keyboard.current.dKey.isPressed)
         {
+            if (Keyboard.current.leftShiftKey.isPressed)
+                    moveSpeed = 20f;
+                else
+                {
+                    moveSpeed = 10f;
+                }
             speedX = moveSpeed;
+            transform.localScale = new Vector3(1, 1, 1);
+            anim.SetBool("running", true);
         }
-
+        else
+        {
+            anim.SetBool("running", false);
+        }
         rb.linearVelocity = new Vector2(
             speedX,
             rb.linearVelocity.y
