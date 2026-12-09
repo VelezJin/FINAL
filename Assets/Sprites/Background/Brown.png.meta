@@ -1,11 +1,11 @@
 fileFormatVersion: 2
-guid: 2538710101d0f1f4e8976b3495cd1f75
+guid: ca6a66f8e2ae9c24c8c6b39c49206a0d
 AssetOrigin:
   serializedVersion: 1
   productId: 155360
   packageName: Pixel Adventure 1
   packageVersion: 1.0
-  assetPath: Assets/Pixel Adventure 1/Assets/Background/Green.png
+  assetPath: Assets/Pixel Adventure 1/Assets/Background/Brown.png
   uploadId: 332803
 TextureImporter:
   internalIDToNameTable: []
@@ -52,10 +52,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 64
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
