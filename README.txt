@@ -1,4 +1,7 @@
+Video
 https://youtu.be/-HWMIp97CGI
+Build
+https://drive.google.com/file/d/1VmMCZjaE1I2-3PlhmFX_7aX0ymmFuvjB/view?usp=sharing
 Who are your team members? 
 	Jin Velez, Alicia Williams
 Who did what?
