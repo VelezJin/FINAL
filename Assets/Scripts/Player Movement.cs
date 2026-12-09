@@ -24,10 +24,12 @@ public class PlayerMovement : MonoBehaviour
         if (Keyboard.current.aKey.isPressed)
         {
             speedX = -moveSpeed;
+            transform.localScale = new Vector3(-1, 1, 1);
         }
         else if (Keyboard.current.dKey.isPressed)
         {
             speedX = moveSpeed;
+            transform.localScale = new Vector3(1, 1, 1);
         }
 
         rb.linearVelocity = new Vector2(
