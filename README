@@ -1,0 +1,34 @@
+## Submission Items-
+
+# Game Build Document: 
+# https://drive.google.com/file/d/1VmMCZjaE1I2-3PlhmFX_7aX0ymmFuvjB/view
+
+# Video: 
+# https://youtu.be/A_D0Y0m5-Sk
+
+## Alicia Williams Completed:
+
+# Player Movement Script
+# Video 
+# Readme Document 
+
+## Vin Valez Completed:
+
+# Level Manager Script 
+# Item Manager Script
+# Player Sprite Script
+# Level Design
+
+## What are the modifications you made to the game?
+
+# We added an item manager script to hide items once the player interacted with them to simulate the player collecting an item. Once the player has collected all the items we scripted the Level Manager to schange the scene. 
+
+# We scripted the player's speed to change when pressing the sprint key, acting as a speed boost. 
+
+## What's the biggest challenge you have so far?
+
+# The biggest Challenge was finding the setting for the speed of the player movement. This includes things like velocity, speed, and gravity. 
+
+## Will you continue working on this assignment? If yes, what might be some changes you will add later?
+
+# If we were to continue working on the assignment, we could add an UI element that lists the amount of items the player has collected and continously updates as they play. 
