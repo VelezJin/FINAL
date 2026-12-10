@@ -6,6 +6,7 @@ Who are your team members?
 	Jin Velez, Alicia Williams
 Who did what?
 	Alicia - 
+player movement script
 added sprinting to player movement
 	Jin - 
 base player movement
